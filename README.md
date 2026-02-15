@@ -1,2 +1,2 @@
 # cyber-secure-website
-A cybersecurity-focused website showcasing secure authentication, robust data encryption, and defenses against common web vulnerabilities and attacks.
+A cybersecure website designed to demonstrate secure authentication, data encryption, and protection against common web attacks.
